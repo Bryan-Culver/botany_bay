@@ -2,6 +2,7 @@
   "name": "botany-bay",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "workspaces": ["apps/*", "packages/*"],
   "engines": { "node": ">=22.13" },
   "scripts": {

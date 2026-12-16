@@ -32,3 +32,13 @@ You need Node 22.13 or later.
     npm test
 
 Each covers every package. Name every test that proves a requirement with that requirement's ID, for example `BR-10 an update holds at most 10 photos`.
+
+## At the end of each sprint
+
+1. Run a security scan: `npm audit`, plus the repository's Dependabot and secret scanning alerts.
+2. Go through the open Dependabot pull requests. Rebase and merge the ones that still apply, and close the ones that don't.
+3. Fix critical findings within 7 days and high findings within 30 (spec Section 13.7).
+
+## License
+
+Proprietary. You may read this code and run it for noncommercial research. Any other use needs written permission. See [LICENSE](LICENSE).
