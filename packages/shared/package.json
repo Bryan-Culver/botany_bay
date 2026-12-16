@@ -1,0 +1,8 @@
+{
+  "name": "@botany-bay/shared",
+  "version": "0.1.0",
+  "private": true,
+  "exports": "./src/index.ts",
+  "scripts": { "typecheck": "tsc", "test": "vitest run" },
+  "devDependencies": { "vitest": "^5.1.2" }
+}
