@@ -949,7 +949,7 @@ Growth beyond these figures is treated as a funded scaling project, not an MVP r
 
 ### 12.6 Compatibility
 
-- iOS 16 or later; Android 10 (API level 29) or later.
+- iOS 16.4 or later; Android 10 (API level 29) or later.
 - Phones in portrait orientation are the primary target; tablets are supported in a phone layout.
 - Public web pages support current versions of Safari, Chrome, Firefox, and Edge, including mobile browsers.
 
@@ -1190,7 +1190,7 @@ Every requirement is proven by a named test, releases are blocked by a short lis
 
 ### 15.3 Devices
 
-One current iPhone and one older mid-range Android phone, plus iOS simulators and Android emulators covering the oldest supported versions (iOS 16, Android 10). No paid device farms for the MVP.
+One current iPhone and one older mid-range Android phone, plus iOS simulators and Android emulators covering the oldest supported versions (iOS 16.4, Android 10). No paid device farms for the MVP.
 
 ### 15.4 Release-blocking conditions
 
@@ -1393,6 +1393,7 @@ If Botany Bay is shut down, members receive at least 90 days' notice, export rem
 | D-22 | North-star metric: consistent growers | 14.1 |
 | D-23 | Four validation rings timed to the growing season | 15.6, 15.7 |
 | D-24 | "Green" replaces "grow" as the name of the core unit; requirement IDs become BB-GREEN-nnn | 1.5 |
+| D-25 | Minimum iOS version is 16.4, the lowest that Expo SDK 58 supports | 12.6, 15.3 |
 
 ### Appendix C. Open questions
 
