@@ -34,6 +34,8 @@ Work is done only when all of these hold:
     npm run typecheck
     npm test
 
+CI (`.github/workflows/ci.yml`) runs these plus the web and mobile builds on every pull request. Keep it passing when you add packages or scripts.
+
 ## Pull requests
 
 Use the pull request template. List requirement IDs, tests added and migration notes. Do not merge on a failing check.
