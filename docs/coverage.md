@@ -1,0 +1,165 @@
+# Requirement coverage
+
+Each requirement in the specification and the issues that deliver or verify it.
+
+| Requirement | Issues |
+| --- | --- |
+| BB-ACCT-001 | S02-4, S02-5 |
+| BB-ACCT-002 | S02-7 |
+| BB-ACCT-003 | S02-6, S02-7 |
+| BB-ACCT-004 | S05-7 |
+| BB-ACCT-005 | S02-1, S05-7 |
+| BB-AN-001 | S12-4, S17-5 |
+| BB-AN-002 | S12-4 |
+| BB-ARCH-001 | S02-3 |
+| BB-ARCH-002 | S02-3 |
+| BB-ARCH-003 | S08-4, S15-4 |
+| BB-ARCH-004 | S01-5, S04-1, S14-6 |
+| BB-BED-001 | S03-5 |
+| BB-BED-002 | S03-5 |
+| BB-BED-003 | S03-5 |
+| BB-BED-004 | S03-5 |
+| BB-BED-005 | S03-5 |
+| BB-BED-006 | S07-2 |
+| BB-CMT-001 | S08-2 |
+| BB-CMT-002 | S08-2 |
+| BB-CMT-003 | S08-3 |
+| BB-CMT-004 | S08-2 |
+| BB-DATA-001 | S13-5 |
+| BB-DATA-002 | S06-1 |
+| BB-DATA-003 | S06-2 |
+| BB-DATA-004 | S06-2, S15-2 |
+| BB-DATA-010 | S02-1, S03-1 |
+| BB-DATA-011 | S03-1, S03-2 |
+| BB-DATA-012 | S02-1, S02-2 |
+| BB-DATA-013 | S02-1 |
+| BB-DATA-020 | S04-1, S04-5 |
+| BB-DATA-021 | S04-5 |
+| BB-DATA-022 | S04-5 |
+| BB-DATA-023 | S04-6 |
+| BB-DATA-030 | S06-4, S12-3 |
+| BB-DATA-031 | S06-4 |
+| BB-DATA-032 | S06-4, S12-3 |
+| BB-DATA-033 | S06-2, S06-4 |
+| BB-DATA-040 | S06-5 |
+| BB-DATA-041 | S04-1 |
+| BB-DATA-042 | S06-5, S15-5 |
+| BB-DATA-050 | S13-5 |
+| BB-DATA-051 | S13-5 |
+| BB-DATA-060 | S01-5 |
+| BB-DATA-061 | S01-5, S15-4 |
+| BB-DISC-001 | S11-1, S11-4 |
+| BB-DISC-002 | S11-1, S16-1 |
+| BB-DISC-003 | S11-3, S11-4 |
+| BB-DISC-004 | S11-1 |
+| BB-DISC-010 | S12-1 |
+| BB-DISC-011 | S12-2 |
+| BB-DISC-012 | S12-1 |
+| BB-DISC-020 | S11-5 |
+| BB-DISC-021 | S11-5 |
+| BB-DISC-022 | S11-5 |
+| BB-DISC-023 | S07-4, S11-3 |
+| BB-DISC-030 | S09-4, S11-3, S11-6 |
+| BB-DISC-031 | S09-4, S11-3, S12-1, S14-5 |
+| BB-ERR-001 | S03-2, S05-2, S14-4 |
+| BB-ERR-002 | S04-4, S14-4 |
+| BB-ERR-003 | S05-2, S14-4 |
+| BB-FB-001 | S10-5 |
+| BB-FB-002 | S12-5 |
+| BB-FB-003 | S10-5 |
+| BB-FEED-001 | S07-3, S07-4 |
+| BB-FEED-002 | S11-3 |
+| BB-FEED-003 | S07-4 |
+| BB-GREEN-001 | S03-4 |
+| BB-GREEN-002 | S03-4 |
+| BB-GREEN-003 | S03-4, S04-6, S10-2 |
+| BB-NTF-001 | S08-4 |
+| BB-NTF-002 | S08-5 |
+| BB-NTF-003 | S08-5 |
+| BB-NTF-004 | S08-4, S14-5 |
+| BB-PLANT-001 | S03-3 |
+| BB-PLANT-002 | S03-3 |
+| BB-PLANT-003 | S03-4 |
+| BB-REM-001 | S05-4 |
+| BB-REM-002 | S05-5 |
+| BB-REM-003 | S05-6 |
+| BB-REM-004 | S05-5 |
+| BB-REM-005 | S05-4 |
+| BB-RXN-001 | S08-1 |
+| BB-SAFE-001 | S09-3 |
+| BB-SAFE-002 | S07-6 |
+| BB-SAFE-003 | S09-5, S09-6 |
+| BB-SEC-001 | S02-4 |
+| BB-SEC-002 | S02-4, S10-6 |
+| BB-SEC-010 | S13-2 |
+| BB-SEC-011 | S13-2 |
+| BB-SEC-012 | S13-2 |
+| BB-SEC-013 | S02-5, S13-2 |
+| BB-SEC-020 | S06-2, S13-1 |
+| BB-SEC-021 | S13-3, S15-6 |
+| BB-SEC-022 | S13-4 |
+| BB-SEC-030 | S08-6 |
+| BB-SEC-031 | S08-6 |
+| BB-SHR-001 | S10-3 |
+| BB-SHR-002 | S10-4 |
+| BB-SOC-001 | S07-1 |
+| BB-SOC-002 | S07-1 |
+| BB-TS-001 | S09-4 |
+| BB-TS-002 | S09-3 |
+| BB-TS-003 | S09-3 |
+| BB-TS-010 | S01-9, S09-1 |
+| BB-TS-011 | S09-1 |
+| BB-TS-012 | S01-9, S09-2 |
+| BB-TS-013 | S09-1, S16-2 |
+| BB-TS-020 | S08-6 |
+| BB-TS-021 | S08-6, S09-5, S15-6 |
+| BB-TS-022 | S08-6 |
+| BB-UPD-001 | S04-3 |
+| BB-UPD-002 | S04-2 |
+| BB-UPD-003 | S05-2 |
+| BB-UPD-004 | S05-1, S07-3 |
+| BB-UPD-005 | S03-2, S04-4 |
+| BB-VER-001 | S01-4, S17-1 |
+| BB-VER-002 | S01-4, S17-1 |
+| BB-VER-003 | S01-4, S17-1 |
+| BB-WEB-001 | S10-1 |
+| BB-WEB-002 | S10-1 |
+| BB-WEB-003 | S12-1 |
+| BR-01 | S02-2 |
+| BR-02 | S02-2 |
+| BR-03 | S02-3, S04-6, S10-2, S14-5 |
+| BR-04 | S02-3, S07-1 |
+| BR-05 | S02-3, S07-2, S14-5 |
+| BR-06 | S02-3, S07-2, S14-5 |
+| BR-07 | S02-3, S07-6, S14-5 |
+| BR-08 | S02-2, S05-1 |
+| BR-09 | S02-2, S04-3 |
+| BR-10 | S02-2, S04-2 |
+| BR-11 | S09-7 |
+| QA-AVAIL-01 | S06-3 |
+| QA-EFF-01 | S04-4 |
+| QA-EFF-02 | S04-4 |
+| QA-EFF-03 | S04-2 |
+| QA-EFF-04 | S06-3, S16-3 |
+| QA-PERF-01 | S03-6, S14-1 |
+| QA-PERF-02 | S07-3, S07-4, S14-1, S14-2 |
+| QA-PERF-03 | S03-2, S04-3, S14-1 |
+| QA-PERF-04 | S05-1, S14-1 |
+| QA-PERF-05 | S10-1, S14-2 |
+| QA-PERF-06 | S04-5, S14-2 |
+| QA-REL-01 | S06-3 |
+| QA-REL-02 | S03-2, S04-4, S14-4 |
+| QA-RES-01 | S06-6, S14-4 |
+| QA-RES-02 | S09-1, S14-4 |
+| QA-RES-03 | S06-5, S15-5 |
+| QA-SCALE-01 | S14-2 |
+| QA-SCALE-02 | S14-2, S16-3 |
+| QA-SCALE-03 | S14-2 |
+| QA-SCALE-04 | S05-1, S14-2 |
+| UJ-01 | S02-7, S06-6, S16-4 |
+| UJ-02 | S04-3, S06-6, S16-4 |
+| UJ-03 | S05-6, S06-6, S16-4 |
+| UJ-04 | S16-4, S17-3 |
+| UJ-05 | S10-3, S16-4, S17-3 |
+| UJ-06 | S10-4, S16-4, S17-3 |
+| UJ-07 | S03-6, S06-6, S16-4 |
