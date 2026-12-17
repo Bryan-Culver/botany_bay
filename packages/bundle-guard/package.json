@@ -1,0 +1,14 @@
+{
+  "name": "@botany-bay/bundle-guard",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:json": "mkdir -p ../../traceability/results && vitest run --reporter=json --outputFile=../../traceability/results/bundle-guard.json",
+    "scan": "node src/cli.ts"
+  },
+  "devDependencies": { "@types/node": "^22.0.0", "vitest": "^5.1.2" }
+}

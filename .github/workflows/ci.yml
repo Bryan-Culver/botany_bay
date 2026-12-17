@@ -46,16 +46,29 @@ jobs:
       - name: Build mobile app bundle
         run: npx expo export --platform android --output-dir "$RUNNER_TEMP/expo-export"
         working-directory: apps/mobile
+      # BB-ARCH-004: fail if an elevated Supabase key is in anything a client receives.
+      - name: Check bundles for service keys
+        run: npm run scan --workspace @botany-bay/bundle-guard -- "$RUNNER_TEMP/expo-export" "$GITHUB_WORKSPACE/apps/web/dist"
 
-  # Placeholder jobs required by spec 16.4. Later issues replace the echo with
+  # Spec 16.4 jobs. The integration job is a placeholder; a later issue replaces its echo with
   # the real suites; they stay separate so a failure names the layer that broke.
   database:
     name: Database and row-level security tests
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      DO_NOT_TRACK: "1"
     steps:
       - uses: actions/checkout@v4
-      - run: echo "No database or row-level security tests yet (added from S02-3)."
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.6.0
+      - name: Start a clean local database
+        run: supabase db start
+      - name: Apply all migrations and seed
+        run: supabase db reset
+      - name: Run database tests (pgTAP)
+        run: supabase test db
 
   integration:
     name: Integration tests

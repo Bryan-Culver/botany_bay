@@ -1,0 +1,1 @@
+-- Synthetic development data only (spec 16.3). Product seed data arrives with the product tables in S02.
