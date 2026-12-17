@@ -14,7 +14,7 @@
     "traceability": "npm run test:json --workspaces --if-present; npm run report --workspace @botany-bay/traceability"
   },
   "devDependencies": {
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "eslint-config-expo": "~58.0.4",
     "typescript": "~6.0.3"
   }
