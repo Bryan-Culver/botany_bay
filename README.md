@@ -12,7 +12,7 @@ Botany Bay is a mobile social network for gardeners, built around documented pla
 | [apps/web](apps/web) | Read-only public pages on Cloudflare Workers |
 | [packages/shared](packages/shared) | Types, limits and rules used by both apps |
 | [supabase](supabase) | Database migrations, Edge Functions and database tests |
-| [docs](docs) | Product specification |
+| [docs](docs) | Product specification and architecture decision records |
 
 ## Set up
 
