@@ -3,7 +3,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [master]
+    branches: [main]
 
 permissions:
   contents: read
@@ -35,3 +35,21 @@ jobs:
       - name: Build mobile app bundle
         run: npx expo export --platform android --output-dir "$RUNNER_TEMP/expo-export"
         working-directory: apps/mobile
+
+  # Placeholder jobs required by spec 16.4. Later issues replace the echo with
+  # the real suites; they stay separate so a failure names the layer that broke.
+  database:
+    name: Database and row-level security tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "No database or row-level security tests yet (added from S02-3)."
+
+  integration:
+    name: Integration tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "No integration tests yet (added from S06-6)."
