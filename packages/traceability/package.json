@@ -1,0 +1,14 @@
+{
+  "name": "@botany-bay/traceability",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "test:json": "vitest run --reporter=json --outputFile=../../traceability/results/traceability.json",
+    "report": "node src/cli.ts"
+  },
+  "devDependencies": { "vitest": "^5.1.2" }
+}

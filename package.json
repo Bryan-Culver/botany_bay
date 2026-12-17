@@ -10,7 +10,8 @@
     "web": "npm run dev --workspace @botany-bay/web",
     "lint": "eslint . --max-warnings 0",
     "typecheck": "npm run typecheck --workspaces",
-    "test": "npm run test --workspaces"
+    "test": "npm run test --workspaces",
+    "traceability": "npm run test:json --workspaces --if-present; npm run report --workspace @botany-bay/traceability"
   },
   "devDependencies": {
     "eslint": "^9.39.5",
