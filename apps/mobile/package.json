@@ -10,7 +10,7 @@
     "ios": "expo run:ios",
     "typecheck": "expo customize tsconfig.json && tsc --noEmit",
     "test": "jest",
-    "test:json": "jest --json --outputFile=../../traceability/results/mobile.json"
+    "test:json": "mkdir -p ../../traceability/results && jest --json --outputFile=../../traceability/results/mobile.json"
   },
   "jest": {
     "preset": "jest-expo"

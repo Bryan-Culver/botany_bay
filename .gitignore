@@ -2,7 +2,7 @@ node_modules/
 .DS_Store
 *.log
 coverage/
-traceability/
+/traceability/
 
 # Secrets stay in GitHub, Expo, Supabase and Cloudflare secret stores
 .env
