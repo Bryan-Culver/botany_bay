@@ -4,6 +4,6 @@
   "private": true,
   "license": "UNLICENSED",
   "exports": "./src/index.ts",
-  "scripts": { "typecheck": "tsc", "test": "vitest run" },
+  "scripts": { "typecheck": "tsc", "test": "vitest run", "test:json": "vitest run --reporter=json --outputFile=../../traceability/results/shared.json" },
   "devDependencies": { "vitest": "^5.1.2" }
 }

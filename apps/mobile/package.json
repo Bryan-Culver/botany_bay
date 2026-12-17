@@ -9,7 +9,8 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "typecheck": "expo customize tsconfig.json && tsc --noEmit",
-    "test": "jest"
+    "test": "jest",
+    "test:json": "jest --json --outputFile=../../traceability/results/mobile.json"
   },
   "jest": {
     "preset": "jest-expo"

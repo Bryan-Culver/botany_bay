@@ -30,6 +30,17 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
+      # Report only: gaps never fail the build at this stage (S01-4, BB-VER-002).
+      - name: Generate traceability report
+        if: ${{ !cancelled() }}
+        run: npm run traceability
+      - name: Attach traceability report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: traceability-matrix
+          path: traceability/matrix.md
+          if-no-files-found: warn
       - name: Build public web pages
         run: npm run build --workspace @botany-bay/web
       - name: Build mobile app bundle
